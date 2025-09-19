@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<style>
+  .example-text {
+    color: white !important;
+  }
+</style>
+
+    <!--Topbar-->
+    {% include 'topbar.html' %}
+    <!--Topbar end-->
+
+    
+<div class="container">
+<h1 >About Me</h1>
+<p style="color: black; text-shadow: 1px 1px 1px slateblue !important;">I’m Tyler. I build websites that don’t take your time or accounting space</p>
+<p style="color: black; text-shadow: 1px 1px 1px slateblue !important;">If you’ve ever tried to use a drag-and-drop builder and realized you don't have time to figure out why 1px of a difference makes your entire webpage flip upside down that's why im here</p>
+<p style="color: black; text-shadow: 1px 1px 1px slateblue !important;">No bloated templates. No weird subscription traps. Just functional sites that look good and actually work.</p>
+<p style="color: black; text-shadow: 1px 1px 1px slateblue !important;">Need a landing page, a contact form, or something that doesn’t crash when you breathe on it? Hit me up.</p>
+</div>
+    <!--Footer-->
+    {% include 'footer.html' %}
+    <!--Footer end-->
+
+{% endblock %}

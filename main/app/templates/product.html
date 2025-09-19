@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% load static %}
+    <!--Topbar-->
+    {% include 'topbar.html' %}
+    <!--Topbar end-->
+<div class="container">
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card mb-3">
+        <h3 class="card-header" style="color: black; text-shadow: 1px 1px 1px grey;">Website Development</h3>
+        <div class="card-body">
+            <img src="{% static 'images/websiteimg.png' %}" alt="Website Image" width="100%">
+          <p class="card-text" style="color: black; text-shadow: 1px 1px 1px slateblue !important;">Get your brand built and launched online quickly</p>
+        </div>
+      {% url 'website' as website_url %}
+      <button type="button" class="btn btn-primary" onclick="location.href='{{ website_url }}'">Primary</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!--Footer-->
+    {% include 'footer.html' %}
+    <!--Footer end-->
+
+
+{% endblock %}

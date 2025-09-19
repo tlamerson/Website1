@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+  <div class="container-fluid">
+    <p>Amerson</p>
+    <a class="navbar-brand" href="#">Websites</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarColor02">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="{% url 'main' %}">Home
+            <span class="visually-hidden">(current)</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'product' %}">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'about' %}">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'reviews' %}">Reviews</a>
+        </li>
+      </ul>
+      <!--Social media-->
+      <div class="row">
+        <!-- LinkedIn -->
+        <div class="col-md-3">
+        <a href="https://www.linkedin.com/in/tyler-amerson-57ab31377/" class="nav-link" target="_blank">
+        <i class="fab fa-linkedin fa-2x"></i>
+        </a>
+        </div>
+
+        <!-- Facebook -->
+        <div class="col-md-3">
+        <a href="https://www.facebook.com/tyler.amerson.644263/" class="nav-link" target="_blank">
+        <i class="fab fa-facebook fa-2x"></i>
+        </a>
+        </div>
+
+        <!-- GitHub -->
+        <div class="col-md-3">
+        <a href="https://github.com/tlamerson" class="nav-link" target="_blank">
+        <i class="fab fa-github fa-2x"></i>
+        </a>
+        </div>
+      </div>
+      <!--Social media end-->
+    </div>
+  </div>
+</nav>
+
+<div style="height: 3px; width: 100%; background-color: slateblue;"></div>
+
+{% endblock %}

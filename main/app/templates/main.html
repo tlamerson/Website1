@@ -1,0 +1,126 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+    <!--Topbar-->
+    {% include 'topbar.html' %}
+    <!--Topbar end-->
+    <!--In house styling because im lazy-->
+    <style>
+      .white{
+        color: white !important;
+      }
+      .row {
+  display: flex;
+  align-items: stretch;
+}
+
+.col-md-4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.icon-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+    </style>
+    <!--In house styling because im lazy end-->
+    <!--First content row-->
+    <header class="bg-dark text-white text-center py-5" style="background-image: url('your-image.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+    <h1 class="display-4 fw-bold" style="color: black; text-shadow: 1px 1px 1px grey;">Your Digital Wingman</h1>
+    <p class="lead">Your launchpad to the next era of digital influence</p>
+      {% url 'website' as website_url %}
+      <button type="button" class="btn btn-primary" onclick="location.href='{{ website_url }}'">Learn more.</button>
+    </div>
+    </header>
+    <!--Blue line spacing-->
+    <div style="height: 3px; width: 100%; background-color: slateblue;"></div>
+    <!--Blue line spacing-->
+
+    <!--Spacing-->
+    <div style="height: 20px; width: 100%;"></div>
+    <!--Spacing-->
+
+    <!--Container for some basic text-->
+    <div class="container">
+    <h1 class="display-4 text-center">Website Development Agency</h1>
+    <p class="text-center white">We build fully developed websites with multiple pages, streamlined SEO, and online branding—making it easy for your clients to connect with you.</p>
+    <div class="text-center">
+      {% url 'website' as website_url %}
+      <button type="button" class="btn btn-primary" onclick="location.href='{{ website_url }}'">Learn more.</button>
+    </div>    
+    </div>
+    <!--End-->
+
+    <!--uhhh. 6 little thingies-->
+    <div class="container text-center">
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'images/responsive.png' %}" alt="Icon" style="width: 250px;" class="icon-img">
+      <h4>Flexible Across Platforms</h4>
+      <h3>Build Once. Thrive Everywhere.</h3>
+      <p style="color: black; text-shadow: 1px 1px 1px slateblue !important;">We create responsive websites that look stunning and perform flawlessly on desktop, tablet, and mobile—so your brand reaches users wherever they are.</p>
+    </div>
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'images/investment.png' %}" alt="Icon" style="width: 250px;" class="icon-img">
+      <h4>Great Return on Investment</h4>
+      <h3>One Client. Full Payback. Endless Potential.</h3>
+      <p style="color: black; text-shadow: 1px 1px 1px slateblue !important;">Our websites start at a price point you can earn back with just one new client. If having a professional online presence helps you land even one project a month, your site pays for itself many times over. That’s not just ROI—it’s smart business.</p>
+    </div>
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'images/branding.png' %}" alt="Icon" style="width: 250px;" class="icon-img">
+      <h4>Smooth Recognizable Branding</h4>
+      <h3>Make Your First Impression Unforgettable.</h3>
+      <p style="color: black; text-shadow: 1px 1px 1px slateblue !important;">We craft digital experiences that reflect your brand’s voice, values, and vibe—so visitors remember you long after they’ve clicked away.</p>
+    </div>
+    <!-- Repeat col-md-4 for more icons -->
+  </div>
+</div>
+</div>
+    <!--End-->
+    <!--Spacing-->
+    <div style="height: 80px; width: 100%;"></div>
+    <!--Spacing-->
+    <!--Blue line spacing-->
+    <div style="height: 3px; width: 100%; background-color: slateblue;"></div>
+    <!--Blue line spacing-->
+    <section class="bg-dark text-white py-5" style="background-image: url('your-image.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+    <div class="row align-items-center">
+      <!-- Left Half: Title -->
+      <div class="col-md-6 text-md-start text-center mb-4 mb-md-0">
+        <h1 class="display-4 fw-bold" style="color: black; text-shadow: 1px 1px 1px grey;">Why us?</h1>
+      </div>
+
+      <!-- Right Half: Lore + CTA -->
+      <div class="col-md-6 text-md-start text-center">
+        <p class="lead">Get online. Get noticed. Get a dollar out of your dime!</p>
+      {% url 'website' as website_url %}
+      <button type="button" class="btn btn-primary" onclick="location.href='{{ website_url }}'">Learn more.</button>      </div>
+    </div>
+  </div>
+</section>
+    <!--Blue line spacing-->
+    <div style="height: 3px; width: 100%; background-color: slateblue;"></div>
+    <!--Blue line spacing-->
+    <!--First content row end-->
+    <!--Spacing-->
+    <div style="height: 20px; width: 100%;"></div>
+    <!--Spacing-->
+<!--Customer quotes-->
+<div class="container">
+  <div class="row">
+    <div class="col-md-4">
+</div>
+  
+</div>
+</div>
+</div>
+    <!--Footer-->
+    {% include 'footer.html' %}
+    <!--Footer end-->
+
+{% endblock %}

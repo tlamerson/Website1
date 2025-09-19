@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+    <!--Topbar-->
+    {% include 'topbar.html' %}
+    <!--Topbar end-->
+    <!--Header-->
+    <header class="bg-dark text-white text-center py-5" style="background-image: url('your-image.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+    <h1 class="display-4 fw-bold">Website Dev</h1>
+    <p class="lead">subheader of some sort</p>
+    <a href="#cta" class="btn btn-primary btn-lg mt-3">call to action</a>
+    </div>
+    </header>
+    <!--Header end-->
+
+    <!--Content about websites-->
+    <h2>Example body text</h2>
+    <p>Nullam quis risus eget vel eu leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam id dolor id nibh ultricies vehicula.</p>
+    <p><small>This line of text is meant to be treated as fine print.</small></p>
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    <p>Nullam quis risus eget vel eu leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam id dolor id nibh ultricies vehicula.</p>
+    <!--Content end-->
+    
+    <!--Next back bar-->
+    <div class="d-flex justify-content-between align-items-center">
+    <button type="button" class="btn btn-primary">Back</button>
+    <button type="button" class="btn btn-primary">Next</button>
+    </div>
+    <!--Next back end-->
+
+    <!--Footer-->
+    {% include 'footer.html' %}
+    <!--Footer end-->
+
+{% endblock %}

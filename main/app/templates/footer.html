@@ -1,0 +1,82 @@
+{% block content %}
+{% load static %}
+  <style>
+    .contact-wrapper-footer {
+      background-image: url("{% static 'images/backgroundfooter.png' %}");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      padding: 60px 20px;
+      color: #fff;
+    }
+
+    .contact-wrapper-footer a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .contact-wrapper-footer input,
+    .contact-wrapper-footer textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      margin-bottom: 15px;
+    }
+
+    .contact-wrapper-footer button {
+      background-color: #007bff;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .contact-wrapper-footer img {
+      max-width: 200px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+      <!--Blue line spacing-->
+    <div style="height: 3px; width: 100%; background-color: slateblue;"></div>
+    <!--Blue line spacing-->
+  <div class="contact-wrapper-footer">
+    <div class="container">
+      <div class="row">
+        <!-- Left Column -->
+        <div class="col-md-6 mb-4">
+          <h2 class="white-text-enhanced">Amerson Services</h2>
+          <p>Lamar, SC 29069</p>
+          <p>Contact number: 843-610-1932</p>
+          <p>Email: <a href="mailto:tlamerson93@gmail.com">tlamerson93@gmail.com</a></p>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-md-6">
+          <h3>Get in Touch</h3>
+          <form>
+            <label>Name</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Phone</label>
+            <input type="tel" required>
+
+            <label>Message</label>
+            <textarea rows="4" required></textarea>
+
+            <button type="submit" class="btn btn-primary" style="background-color: slateblue;">SUBMIT</button>
+          </form>
+        </div> 
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+{% endblock %}
+{# Included in base.html — do not include elsewhere #}

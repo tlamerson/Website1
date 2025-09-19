@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+    <!--Topbar-->
+    {% include 'topbar.html' %}
+    <!--Topbar end-->
+    <!--Header-->
+    <header class="bg-dark text-white text-center py-5" style="background-image: url('your-image.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+    <h1 class="display-4 fw-bold" style="color: black;">Website Dev</h1>
+    <p class="lead">Cheap quick deployment</p>
+    <a href="https://buy.stripe.com/test_14A00beBl4ajexJ9qsb3q00" class="btn btn-primary btn-lg mt-3">Launch Your Website</a>
+    </div>
+    </header>
+    <!--Header end-->
+
+    <!--Content about websites-->
+    <h2>What you'll be getting</h2>
+    <p>This multi-page website acts as your digital HQ: showcasing your products, connecting your services, and making your brand unforgettable. Whether you're selling, booking, or just building trust, this site puts your entire operation on display with speed and style.</p>
+    <ul>
+        <li>- Up to 10 custom pages (Home, About, Services, Contact, etc.)</li>
+        <li>- Branding integration using your colors, icons, and vibe</li>
+        <li>- Responsive design that works on phones, tablets, and desktops</li>
+        <li>- Free hosting via our trusted provider (no hidden fees)</li>
+        <li>- SEO-ready structure to help you show up on Google</li>
+        <li>- Contact form with email notifications and spam protection</li>
+        <li>- Product or service showcase with clean, modular layouts</li>
+        <li>- Social media links and shareable previews</li>
+        <li>- Basic analytics setup to track visitors and engagement</li>
+        <li>- 1 revision round to tweak and polish post-launch</li>
+
+    </ul>
+    <p>Additional details can be worked out through email or call when discussing what you want.</p>
+    <!--Content end-->
+    
+    <!--Next back bar-->
+    <div class="d-flex justify-content-between align-items-center">
+    <!--<button type="button" class="btn btn-primary">Back</button>
+    <button type="button" class="btn btn-primary">Next</button>-->
+    </div> 
+    <!--Next back end-->
+
+    <!--Footer-->
+    {% include 'footer.html' %}
+    <!--Footer end-->
+
+{% endblock %}
